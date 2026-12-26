@@ -16,3 +16,4 @@ A professional, interactive web application built with **Streamlit** that uses M
 - **Machine Learning** (Scikit-Learn)
 - **Visualization** (Plotly Express)
 - **Web Framework** (Streamlit)
+https://ai-insight-engine-jcrnfmdltqbdmkrrgps2qv.streamlit.app/
